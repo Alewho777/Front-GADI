@@ -1,0 +1,135 @@
+/* Global styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Container styles */
+.ingreso-titulos {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading styles */
+.ingreso-titulos h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+/* Form container styles */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group, .mat-form-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Label styles */
+.mat-label {
+  font-weight: bold;
+  color: #666;
+}
+
+/* Input styles */
+.mat-input-element {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  transition: border-color 0.3s;
+}
+
+.mat-input-element:focus {
+  border-color: #4285f4;
+  outline: none;
+}
+
+/* Error message styles */
+.mat-error {
+  color: #f44336;
+  font-size: 12px;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* Button container styles */
+.btnContenedor {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px; /* Add gap between buttons */
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .btnContenedor {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* Button styles */
+.btn-submit, button[mat-raised-button][color="warn"] {
+  font-size: 14px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-submit {
+  background-color: #4285f4;
+  color: white;
+}
+
+.btn-submit:hover {
+  background-color: #357ae8;
+  transform: scale(1.05);
+}
+
+button[mat-raised-button][color="warn"] {
+  background-color: #f44336;
+  color: white;
+}
+
+button[mat-raised-button][color="warn"]:hover {
+  background-color: #e53935;
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .btn-submit, button[mat-raised-button][color="warn"] {
+    width: 100%;
+  }
+}
+
+/* Custom styles as requested */
+.Abrir {
+  padding: 0.3rem;
+  margin-left: 22cap;
+}
+
+.Cerrar {
+  padding: 0.3rem;
+  margin-left: 0cap;
+}
+
+/* Margin to separate from sidebar */
+.container {
+  margin-left: 290px; /* Adjust this value as needed */
+}

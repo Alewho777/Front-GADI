@@ -1,0 +1,14 @@
+<app-sidebar *ngIf="rol() ==='Director'" ></app-sidebar>
+<app-sidebar-admin *ngIf="rol() ==='Admin'"></app-sidebar-admin>
+<app-sidebar-coordinador  *ngIf="rol() ==='Coordinador'"></app-sidebar-coordinador>
+<app-sidebar-docente  *ngIf="rol() ==='Docente'"></app-sidebar-docente>
+<app-sidebar-admin *ngIf="rol() ==='Administrador'"></app-sidebar-admin>
+<ngx-ui-loader
+    bgsColor= "#22d2da"
+	text="Cargando datos, espere por favor..."
+	pbColor="22d2da"
+	fgsType="folding-cube"
+    [hasProgressBar]= true
+></ngx-ui-loader>
+<router-outlet></router-outlet>
+<app-footer *ngIf=" footer()"></app-footer>

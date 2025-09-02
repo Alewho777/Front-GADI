@@ -1,0 +1,54 @@
+<nav class="{{explan}} nav navbar-expand-lg navbar-link ">
+  <button mat-icon-button (click)="navbar()">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <div class="container-fluid">
+    <span class="navbar-brand">GADI</span>
+    <span class="flex-spacer"></span>
+    <div class="avatar-{{explan}}">
+      <button mat-icon-button [matMenuTriggerFor]="userMenu" aria-label="User menu">
+
+        {{ inicialesUsuario }}
+
+      </button>
+    </div>
+  </div>
+</nav>
+
+<mat-menu #userMenu="matMenu">
+  
+  <button mat-menu-item (click)="cerrar()">
+    <mat-icon>logout</mat-icon>
+    <span>Cerrar Sesión</span>
+  </button>
+</mat-menu>
+  <mat-sidenav-container class="main"></mat-sidenav-container>
+    <mat-sidenav #sidenav mode="side" [(opened)]="isExpanded" class="sidebar">
+      <mat-toolbar color="primary">
+        <img class="logo" src="assets/img/logo.png" alt="Logo">
+      </mat-toolbar>
+  <div class="main">
+    <div class="sidebar">
+      <mat-nav-list >
+      <img class="logo" src="assets/img/logo.png">
+  
+      <hr class="separator">
+      <li class="nav-item active" routerLinkActive="active">
+      <a routerLink="/mainDocente"><i class="bi bi-house-fill"></i> Inicio</a>
+  
+    </li>
+      <hr class="separator">
+      <li class="nav-item active" routerLinkActive="active">
+      <a routerLink="/mi-distribitivo"><i class="bi bi-book-fill" style="border-right: 80px;"></i> Mi Distributivo</a>
+    </li>
+      <hr class="separator">
+      <li class="nav-item active" routerLinkActive="active">
+        <a routerLink="/persona/form"><i class="bi bi-person-fill"></i> Datos Personales</a>
+      </li>
+      <a routerLink="" ></a>
+      <hr class="separator">
+      <a href=""></a>
+      <hr class="separator"> 
+    </mat-nav-list>
+    </div>
